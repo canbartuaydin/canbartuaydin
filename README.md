@@ -1,4 +1,4 @@
-# Hi, I'm Can Bartu Aydın
+# Hello everyone, I'm Can Bartu Aydın
 
 I'm a Management Information Systems student at Kadir Has University, interested in the intersection of business and technology.
 
